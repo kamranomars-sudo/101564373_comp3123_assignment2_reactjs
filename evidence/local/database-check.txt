@@ -1,0 +1,6 @@
+Isolated MongoDB
+Database: comp3123_assignment2
+Collections: employees, users
+Employee owner references fixture user: true
+Password has bcrypt prefix: true
+Profile picture field exists: true

@@ -1,0 +1,2 @@
+Isolated MongoDB and Cloudinary fixture
+rate-limit: 1 requests, 1 assertions, 0 failures

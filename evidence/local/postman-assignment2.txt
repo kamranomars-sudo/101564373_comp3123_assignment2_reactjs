@@ -1,0 +1,2 @@
+Isolated MongoDB and Cloudinary fixture
+assignment2: 51 requests, 59 assertions, 0 failures

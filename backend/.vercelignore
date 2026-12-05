@@ -1,0 +1,11 @@
+.env
+.git
+evidence
+logs
+test
+*.zip
+scripts
+
+.env.*
+postman
+node_modules
