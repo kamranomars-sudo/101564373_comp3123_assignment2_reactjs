@@ -1,7 +1,7 @@
 
 import 'dotenv/config';
 import mongoose from 'mongoose';
-import { createApp } from './app.js';
+import { createApp } from './createApp.js';
 import User from './models/User.js';
 import { log } from './utils/logger.js';
 

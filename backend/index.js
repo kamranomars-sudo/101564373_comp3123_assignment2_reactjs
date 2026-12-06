@@ -1,6 +1,7 @@
 import 'dotenv/config';
+import express from 'express';
 import mongoose from 'mongoose';
-import { createApp } from './src/app.js';
+import { createApp } from './src/createApp.js';
 import User from './src/models/User.js';
 
 let connection;
@@ -14,8 +15,11 @@ async function connectDatabase() {
   }
   await connection;
 }
-export default createApp({
+const app = express();
+app.disable('x-powered-by');
+app.use(createApp({
   secret: process.env.JWT_SECRET,
   expiresIn: process.env.JWT_EXPIRES_IN ?? '1h',
   connectDatabase
-});
+}));
+export default app;
