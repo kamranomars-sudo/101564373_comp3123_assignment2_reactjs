@@ -1,4 +1,4 @@
-﻿# Assignment 2 verification evidence
+# Assignment 2 verification evidence
 
 Kamran Omar · 101564373
 
@@ -12,5 +12,5 @@ The local run exercised the Vite production build in Chrome against the actual E
 - `local/local-logging.jsonl` contains selected local request and rate-limit events.
 - `local/postman-*.txt` report the Newman runs.
 
-The rubric also requests Atlas collection screenshots, working public deployment screenshots and live URLs. Those are pending.
+The live/ directory shows Vercel health, employee search, and a Cloudinary profile image. The production URLs are in the root README. Atlas console screenshots are pending.
 

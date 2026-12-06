@@ -4,8 +4,8 @@ Kamran Omar · 101564373
 
 GitHub repository designated for submission. [Repository](https://github.com/kamranomars-sudo/101564373_comp3123_assignment2_reactjs)
 
-- [ ] Publish the repository as `101564373_comp3123_assignment2_reactjs` after approval. Provide links for the frontend and backend folders. The project-structure page allows a shared repository for the cloud option.
-- [ ] Deploy the two Vercel projects after approval and record both live URLs in the README. Capture working deployed screens.
+- [x] Published as `101564373_comp3123_assignment2_reactjs` with the frontend and backend in their respective folders. The project-structure page allows a shared repository for the cloud option.
+- [x] Deploy both Vercel projects, record the live URLs in the README, and capture working deployed screens in evidence/live.
 - [ ] Include the source ZIP, README, backend/frontend environment examples, the Assignment 2 Postman collection, and the rate-limit collection.
 - [ ] Capture Atlas screenshots of synthetic users and employees with the owner reference, a visibly hashed password (redact the hash itself), and a profile picture URL.
 - [ ] Include signup and login, validation errors, employee list/add/details/edit/delete, search results, accepted and rejected picture uploads, protected route and logout redirect, rate-limit 429, health and local logging.
@@ -19,5 +19,5 @@ Run against a disposable database with Cloudinary configured. Use a fresh databa
 
 ## Evidence labels
 
-The files under `evidence/local/` come from an isolated local environment. Browser picture tests replace Cloudinary with a fixture. The database check reports isolated MongoDB assertions. Capture live Vercel, Atlas and Cloudinary evidence after approval. Assignment 1 evidence under `backend/evidence/` is historical.
+The files under `evidence/local/` come from an isolated local environment. Browser picture tests replace Cloudinary with a fixture. The database check reports isolated MongoDB assertions. The deployed application screenshots are under evidence/live. Atlas console screenshots are pending. Assignment 1 evidence under `backend/evidence/` is historical.
 

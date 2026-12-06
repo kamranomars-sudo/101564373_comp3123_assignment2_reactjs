@@ -1,4 +1,4 @@
-﻿# Assignment 2 requirements audit
+# Assignment 2 requirements audit
 
 Kamran Omar · 101564373
 
@@ -26,6 +26,6 @@ Work order is backend compatibility and tests, React flows, browser verification
 - [x] Two-user browser exercise and API assertions for foreign deletes. See evidence/local.
 - [x] Vercel configuration, public/private environment examples, README and updated Postman collection.
 - [x] Local build, backend tests, Postman collection runs and browser screenshots.
-- [ ] GitHub publication and commit history. The workspace was supplied without Git metadata.
-- [ ] Live Vercel deployment and smoke tests using Atlas and Cloudinary, plus service URLs and deployed screenshots. Deployment requires approval.
-- [ ] Atlas screenshots, synthetic live marking credentials and the D2L AI Usage Declaration. See SUBMISSION.md.
+- [x] GitHub publication. The supplied workspace contained no prior Git metadata.
+- [x] Live Vercel deployment, Atlas and Cloudinary smoke tests, service URLs and deployed screenshots.
+- [ ] Atlas screenshots, private submission of synthetic marking credentials and the D2L AI Usage Declaration. See SUBMISSION.md.

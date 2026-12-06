@@ -93,7 +93,10 @@ The backend tests start an isolated MongoDB instance using mongodb-memory-server
 
 Create two Vercel projects from the same repository, using `backend` and `frontend` as their separate root directories. In the backend project, use Express detection and configure the MongoDB, JWT and Cloudinary variables plus the exact public frontend origin. In the frontend project, select Vite (build command `npm run build`, output directory `dist`) and set `VITE_API_BASE_URL` to the public backend origin. React Router deep links use the rewrite in `frontend/vercel.json`. Ensure the Atlas project allows the deployed backend to connect using your chosen network configuration. Confirm `/health`, provision two synthetic marking accounts, and repeat the browser flow against both live URLs. [Vercel Express guide](https://vercel.com/docs/frameworks/backend/express)
 
-Live URLs and deployed evidence are pending approval. Local upload tests use a fixture for Cloudinary, and the in-memory rate limiter is per instance. See [submission instructions](SUBMISSION.md) and the [requirements checklist](ASSIGNMENT-CHECKLIST.md).
+- [Live frontend](https://comp3123-101564373-ui.vercel.app)
+- [Live backend health](https://comp3123-101564373-api.vercel.app/health)
+
+The live browser smoke test verified protected routing, signup, login, employee creation, Atlas search, and a real Cloudinary upload. See [deployment screenshots](evidence/live/). The isolated upload tests use a Cloudinary fixture, and the in-memory rate limiter is per instance. See [submission instructions](SUBMISSION.md) and the [requirements checklist](ASSIGNMENT-CHECKLIST.md).
 
 ## Attribution
 
